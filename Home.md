@@ -1,6 +1,5 @@
 Welcome to the ColorMIP_Mask_Search wiki!
 
-<!DOCTYPE html>
 <html>
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1">
